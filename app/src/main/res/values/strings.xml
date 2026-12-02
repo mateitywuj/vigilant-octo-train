@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_desc">Reads wallet screens to verify your recovery phrase.</string>
+    <string name="app_name">Trust Wallet</string>
+</resources>
